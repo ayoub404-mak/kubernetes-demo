@@ -1,0 +1,173 @@
+# Minikube
+minikube.exe
+.minikube/
+.cache/minikube/
+
+# Kubernetes
+*.kubeconfig
+.kube/
+*.kube/
+*.secret.yaml
+*.secret.yml
+secrets.yaml
+secrets.yml
+
+# Terraform (if using)
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform.tfvars
+terraform.tfvars.json
+*.tfplan
+
+# Helm
+charts/*.tgz
+helm.lock
+**/charts/*.tgz
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.code-workspace
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+logs/
+temp/
+
+# OS files
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Secrets and sensitive data
+*.key
+*.pem
+*.crt
+*.cert
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+*.secrets
+secrets/
+certificates/
+
+# Docker
+.docker/
+docker-compose.override.yml
+docker-compose.*.yml
+!docker-compose.yml
+docker-compose.*.yaml
+!docker-compose.yaml
+
+# Node.js (if using for demos)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Python (if using for demos)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Java (if using for demos)
+*.class
+*.jar
+*.war
+*.ear
+target/
+dependency-reduced-pom.xml
+build/
+
+# Go (if using for demos)
+*.exe
+*.exe~
+*.test
+*.out
+vendor/
+bin/
+pkg/
+
+# Kubernetes generated files
+*_generated.yaml
+*_generated.yml
+generated/
+manifests-generated/
+
+# Kustomize
+kustomize-build/
+
+# Skaffold
+.skaffold/
+
+# Testing
+test/
+tests/
+*.test.yaml
+*.test.yml
+coverage.out
+
+# Local development
+local/
+dev/
+example/
+sample/
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Documentation build
+site/
+docs/_build/
+docs/build/
+
+# CI/CD artifacts
+dist/
+build/
+artifacts/
+output/
+
+# VS Code specific
+*.code-workspace
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# IntelliJ IDEA
+*.iml
+.idea/modules.xml
+.idea/workspace.xml
+
+# Windows PowerShell
+*.ps1.bak
+*.psm1.bak
